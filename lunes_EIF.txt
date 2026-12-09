@@ -1,1 +1,13 @@
-En clase hemos aprendido a hacer un commit, un add, a crear un repositorio, a generar el token, a subir los readme al repositorio de github
+En clase hemos aprendido a hacer un commit, un add, a crear un repositorio, a generar el token, a subir los readme al repositorio de github,
+ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+tambien hemos aprendido a crear ramas
+a movernos entre ellas y crear subramas
+tambien a clonar 
+han sido clases muy productivas 
+me esta gustando este temario 
+y estoy aprendiendo mucho
+es de las asignaturas que mas me gustan
+junto a programacion
+junto a sistemas
+y base dedatos
+en resumen me esta gustando el curso
